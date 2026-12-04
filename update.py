@@ -3,7 +3,8 @@ import json, math, re, hashlib, datetime, urllib.request, urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 companies=json.loads((ROOT/'companies.json').read_text())
-path=ROOT/'market.json'
+path=ROOT/'market-v3.json'
+metadata=json.loads((ROOT/'market-metadata.json').read_text())
 now=datetime.datetime.now(datetime.timezone.utc)
 state=json.loads(path.read_text()) if path.exists() else {'prices':{},'seen':[],'stories':[],'history':[]}
 rules=[
@@ -32,6 +33,7 @@ for article in reversed(articles):
         pos=bool(re.search(positive,title,re.I)); neg=bool(re.search(negative,title,re.I))
         if pos==neg: continue
         for universe,rows in companies.items():
+            if metadata[universe]['currency']!='USD' or metadata[universe]['mode']!='provisional': continue
             for c in rows:
                 if c['sector']!=sector: continue
                 ticker=universe+':'+c['ticker']
@@ -44,6 +46,7 @@ state['seen']=sorted(seen)
 state['stories']=state['stories'][-500:]
 snapshot={'time':now.isoformat()}
 for u,rows in companies.items():
+    if metadata[u]['mode']!='provisional': continue
     snapshot[u]=10000*sum(c['cap']*state['prices'].get(u+':'+c['ticker'],100)/100 for c in rows)/sum(c['cap'] for c in rows)
 state['history'].append(snapshot)
 state['history']=state['history'][-1000:]
