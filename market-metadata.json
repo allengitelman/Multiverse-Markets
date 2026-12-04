@@ -1,0 +1,45 @@
+{
+  "MCX": {
+    "name": "Marvel Earth-616",
+    "currency": "USD",
+    "mode": "provisional",
+    "clock": "latest mainline publication as of 2026-12-03; sliding timeline"
+  },
+  "DCX": {
+    "name": "DC Prime Earth",
+    "currency": "USD",
+    "mode": "provisional",
+    "clock": "latest mainline publication as of 2026-12-03"
+  },
+  "MCU": {
+    "name": "Marvel Cinematic Earth",
+    "currency": "USD",
+    "mode": "provisional",
+    "clock": "in-universe 2026 cutoff"
+  },
+  "DCU": {
+    "name": "DCU Earth",
+    "currency": "USD",
+    "mode": "watchlist",
+    "clock": "in-universe 2026 cutoff; sparse evidence"
+  },
+  "MGC": {
+    "name": "Marvel Galactic (comics)",
+    "currency": "GCU",
+    "mode": "watchlist",
+    "clock": "mainline publication cutoff",
+    "note": "GCU is a fictional modeling denomination, not a canonical exchange rate; no USD conversion"
+  },
+  "MCU-GAL": {
+    "name": "MCU Galactic",
+    "currency": "GCU",
+    "mode": "historical only",
+    "clock": "2026 in-universe cutoff"
+  },
+  "DGC": {
+    "name": "DC Galactic",
+    "currency": "DCU-credit",
+    "mode": "research pending",
+    "clock": "mainline publication cutoff"
+  }
+}
