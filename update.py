@@ -7,6 +7,7 @@ path=ROOT/'market.json'
 now=datetime.datetime.now(datetime.timezone.utc)
 state=json.loads(path.read_text()) if path.exists() else {'prices':{},'seen':[],'stories':[],'history':[]}
 rules=[
+('finance',r'bank|insurance|interest rate|credit|lending',r'profit|growth|rally|investment',r'loss|default|failure|crisis|decline'),
 ('energy',r'oil|crude|natural gas|opec',r'surge|rise|jump|gain|rally|cut production',r'fall|drop|slump|plunge|decline'),
 ('technology',r'chip|semiconductor|artificial intelligence|quantum|robotic',r'growth|breakthrough|investment|surge|rise|rally|boom',r'ban|shortage|fall|slump|layoff|decline'),
 ('defense',r'defense|military|aerospace',r'contract|spending increase|investment|expansion|growth',r'cuts|cancel|delay|shortage'),
@@ -14,7 +15,7 @@ rules=[
 ('industrial',r'manufacturing|construction|infrastructure|tariff',r'growth|investment|expansion|stimulus',r'contraction|shortage|recession|tariff increase'),
 ('consumer',r'retail|consumer|restaurant|inflation',r'growth|spending rises|inflation falls',r'weak|slump|inflation rises|decline'),
 ('media',r'advertising|media|streaming',r'growth|surge|investment',r'cuts|decline|slump')]
-query='(oil OR semiconductor OR defense OR biotech OR manufacturing OR retail OR advertising) sourcelang:english'
+query='(oil OR semiconductor OR defense OR biotech OR manufacturing OR retail OR advertising OR banking OR insurance) sourcelang:english'
 url='https://api.gdeltproject.org/api/v2/doc/doc?'+urllib.parse.urlencode({'query':query,'mode':'ArtList','format':'json','maxrecords':75,'timespan':'24h','sort':'DateDesc'})
 with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'MultiverseMarkets/1.0'}),timeout=60) as response:
     articles=json.load(response).get('articles',[])
