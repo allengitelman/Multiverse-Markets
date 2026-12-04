@@ -1,0 +1,29 @@
+[
+  {
+    "ticker": "AIM",
+    "name": "Advanced Idea Mechanics",
+    "cap": 45,
+    "sector": "technology",
+    "business": "experimental robotics",
+    "universe": "Marvel",
+    "reason": "Research institution or noncorporate organization; tracked separately"
+  },
+  {
+    "ticker": "STA",
+    "name": "S.T.A.R. Labs",
+    "cap": 80,
+    "sector": "biotech",
+    "business": "applied scientific research",
+    "universe": "DC",
+    "reason": "Research institution or noncorporate organization; tracked separately"
+  },
+  {
+    "ticker": "CAD",
+    "name": "Cadmus",
+    "cap": 25,
+    "sector": "biotech",
+    "business": "genetic research",
+    "universe": "DC",
+    "reason": "Research institution or noncorporate organization; tracked separately"
+  }
+]
