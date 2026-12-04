@@ -1,59 +1,46 @@
 {
-  "Marvel": [
-    {
-      "ticker": "STK",
-      "name": "Stark Industries",
-      "cap": 200,
-      "sector": "technology",
-      "business": "advanced computing and clean energy"
-    },
+  "MCX": [
     {
       "ticker": "RXN",
       "name": "Roxxon Energy",
       "cap": 170,
       "sector": "energy",
-      "business": "oil, gas and power"
+      "business": "oil, gas and power",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:RXN"
     },
     {
       "ticker": "ALX",
       "name": "Alchemax",
       "cap": 125,
       "sector": "biotech",
-      "business": "industrial biotechnology"
+      "business": "industrial biotechnology",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:ALX"
     },
     {
       "ticker": "OSC",
       "name": "Oscorp",
       "cap": 105,
       "sector": "biotech",
-      "business": "genetics and aerospace research"
-    },
-    {
-      "ticker": "VDM",
-      "name": "Von Doom Industries",
-      "cap": 90,
-      "sector": "industrial",
-      "business": "international conglomerate",
-      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Universe",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "PKR",
-      "name": "Parker Industries",
-      "cap": 85,
-      "sector": "technology",
-      "business": "consumer electronics and communications",
-      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Universe",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "HMR",
-      "name": "Hammer Industries",
-      "cap": 75,
-      "sector": "defense",
-      "business": "military hardware"
+      "business": "genetics and aerospace research",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:OSC"
     },
     {
       "ticker": "FRS",
@@ -61,36 +48,13 @@
       "cap": 70,
       "sector": "technology",
       "business": "electronics",
-      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Universe",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "BYD",
-      "name": "Beyond Corporation",
-      "cap": 65,
-      "sector": "technology",
-      "business": "advanced research",
-      "source": "https://marvel.fandom.com/wiki/Category:Earth-616/Organizations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "ORG",
-      "name": "OrgoCorp",
-      "cap": 65,
-      "sector": "biotech",
-      "business": "extraterrestrial biotechnology",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "PIM",
-      "name": "Pym Technologies",
-      "cap": 60,
-      "sector": "technology",
-      "business": "miniaturization and advanced materials"
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "continuity": "Earth-616 comics",
+      "valuation": "synthetic",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "MCX:FRS"
     },
     {
       "ticker": "CTE",
@@ -98,124 +62,41 @@
       "cap": 55,
       "sector": "technology",
       "business": "industrial research",
-      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Universe",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "QNG",
-      "name": "Qeng Enterprises",
-      "cap": 45,
-      "sector": "industrial",
-      "business": "corporate acquisitions",
-      "source": "https://marvel.fandom.com/wiki/Category:Earth-616/Organizations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "FJK",
-      "name": "Fujikawa Industries",
-      "cap": 40,
-      "sector": "technology",
-      "business": "industrial electronics"
-    },
-    {
-      "ticker": "TRS",
-      "name": "Trask Industries",
-      "cap": 35,
-      "sector": "defense",
-      "business": "robotic security systems"
-    },
-    {
-      "ticker": "HOR",
-      "name": "Horizon Labs",
-      "cap": 35,
-      "sector": "technology",
-      "business": "experimental technology",
-      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Universe",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "BNT",
-      "name": "Baintronics",
-      "cap": 32,
-      "sector": "technology",
-      "business": "electronics and engineering",
-      "source": "https://marvel.fandom.com/wiki/Category:Earth-616/Organizations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "continuity": "Earth-616 comics",
+      "valuation": "synthetic",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "MCX:CTE"
     },
     {
       "ticker": "WTH",
       "name": "Worthington Industries",
       "cap": 30,
       "sector": "industrial",
-      "business": "manufacturing"
-    },
-    {
-      "ticker": "CGI",
-      "name": "Confederated Global Investments",
-      "cap": 30,
-      "sector": "finance",
-      "business": "investment management",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "ISO",
-      "name": "Isodyne Energy",
-      "cap": 28,
-      "sector": "energy",
-      "business": "energy research",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "business": "manufacturing",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:WTH"
     },
     {
       "ticker": "RND",
       "name": "Rand Enterprises",
       "cap": 25,
       "sector": "industrial",
-      "business": "diversified industrial operations"
-    },
-    {
-      "ticker": "OXE",
-      "name": "O.X.E.",
-      "cap": 25,
-      "sector": "biotech",
-      "business": "experimental science",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "BRD",
-      "name": "Brand Corporation",
-      "cap": 24,
-      "sector": "biotech",
-      "business": "biomedical research",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "CYB",
-      "name": "Cybertek",
-      "cap": 20,
-      "sector": "technology",
-      "business": "cybernetic devices"
-    },
-    {
-      "ticker": "MCF",
-      "name": "Midland Circle Financial",
-      "cap": 20,
-      "sector": "finance",
-      "business": "financial services",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "business": "diversified industrial operations",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:RND"
     },
     {
       "ticker": "RCH",
@@ -223,291 +104,141 @@
       "cap": 20,
       "sector": "industrial",
       "business": "diversified holdings",
-      "source": "https://marvel.fandom.com/wiki/Category:Earth-616/Organizations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "LFE",
-      "name": "Life Foundation",
-      "cap": 18,
-      "sector": "biotech",
-      "business": "space and biomedical research"
-    },
-    {
-      "ticker": "ASR",
-      "name": "Asano Robotics",
-      "cap": 18,
-      "sector": "technology",
-      "business": "robotics",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "EEC",
-      "name": "Edison Electric",
-      "cap": 18,
-      "sector": "energy",
-      "business": "electric utilities",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "EPS",
-      "name": "Eastern Pacific Shipping",
-      "cap": 16,
-      "sector": "industrial",
-      "business": "shipping",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "CAL",
-      "name": "Callisto Aerospace",
-      "cap": 15,
-      "sector": "defense",
-      "business": "aerospace",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "GTG",
-      "name": "GT Agrochemical",
-      "cap": 15,
-      "sector": "industrial",
-      "business": "agricultural chemicals",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "ALF",
-      "name": "American Life Assured",
-      "cap": 14,
-      "sector": "finance",
-      "business": "insurance",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "DSC",
-      "name": "Damage Control",
-      "cap": 12,
-      "sector": "industrial",
-      "business": "disaster reconstruction"
-    },
-    {
-      "ticker": "ANV",
-      "name": "Anvil",
-      "cap": 12,
-      "sector": "defense",
-      "business": "private security",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "MTB",
-      "name": "Metrobank",
-      "cap": 12,
-      "sector": "finance",
-      "business": "banking",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "MML",
-      "name": "Momentum Labs",
-      "cap": 10,
-      "sector": "technology",
-      "business": "energy research",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "GMC",
-      "name": "Geffen-Meyer Chemicals",
-      "cap": 10,
-      "sector": "industrial",
-      "business": "chemical manufacturing",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "BSP",
-      "name": "Bishop Security",
-      "cap": 9,
-      "sector": "defense",
-      "business": "security services",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "ATP",
-      "name": "Atreus Plastics",
-      "cap": 9,
-      "sector": "industrial",
-      "business": "plastics",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "continuity": "Earth-616 comics",
+      "valuation": "synthetic",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "MCX:RCH"
     },
     {
       "ticker": "FST",
       "name": "Fisk Industries",
       "cap": 8,
       "sector": "industrial",
-      "business": "real estate and development"
-    },
-    {
-      "ticker": "UAC",
-      "name": "Union Allied Construction",
-      "cap": 8,
-      "sector": "industrial",
-      "business": "construction",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "HBT",
-      "name": "Heirlum Biotechnologies",
-      "cap": 8,
-      "sector": "biotech",
-      "business": "biotechnology",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "business": "real estate and development",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:FST"
     },
     {
       "ticker": "DBL",
       "name": "Daily Bugle",
       "cap": 7,
       "sector": "media",
-      "business": "news publishing"
-    },
-    {
-      "ticker": "GTL",
-      "name": "General Techtronics Laboratories",
-      "cap": 6,
-      "sector": "technology",
-      "business": "scientific research",
-      "source": "https://marvel.fandom.com/wiki/Category:Earth-616/Organizations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "DCL",
-      "name": "Declan Research",
-      "cap": 5,
-      "sector": "biotech",
-      "business": "biomedical research",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "NYB",
-      "name": "New York Bulletin",
-      "cap": 3,
-      "sector": "media",
       "business": "news publishing",
-      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Category:Companies",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "valuation": "synthetic",
+      "id": "MCX:DBL"
+    },
+    {
+      "ticker": "STU",
+      "name": "Stark Unlimited",
+      "cap": 200,
+      "sector": "technology",
+      "business": "advanced engineering and technology",
+      "continuity": "Earth-616 comics",
+      "market": "MCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://marvel.fandom.com/wiki/Stark_Industries_(Earth-616)",
+      "valuation": "synthetic",
+      "id": "MCX:STU"
     }
   ],
-  "DC": [
+  "DCX": [
     {
       "ticker": "WYN",
       "name": "Wayne Enterprises",
       "cap": 220,
       "sector": "industrial",
-      "business": "infrastructure and diversified manufacturing"
+      "business": "infrastructure and diversified manufacturing",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://dc.fandom.com/wiki/Category:Businesses",
+      "valuation": "synthetic",
+      "id": "DCX:WYN"
     },
     {
       "ticker": "LEX",
       "name": "LexCorp",
       "cap": 210,
       "sector": "technology",
-      "business": "energy and advanced technology"
+      "business": "energy and advanced technology",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://dc.fandom.com/wiki/Category:Businesses",
+      "valuation": "synthetic",
+      "id": "DCX:LEX"
     },
     {
       "ticker": "KRD",
       "name": "Kord Industries",
       "cap": 100,
       "sector": "technology",
-      "business": "electronics and robotics"
+      "business": "electronics and robotics",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://dc.fandom.com/wiki/Category:Businesses",
+      "valuation": "synthetic",
+      "id": "DCX:KRD"
     },
     {
       "ticker": "QEN",
       "name": "Queen Industries",
       "cap": 95,
       "sector": "defense",
-      "business": "engineering and aerospace"
-    },
-    {
-      "ticker": "HAL",
-      "name": "Halo Corporation",
-      "cap": 85,
-      "sector": "technology",
-      "business": "advanced technology",
+      "business": "engineering and aerospace",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "LOR",
-      "name": "Maxwell Lord Enterprises",
-      "cap": 75,
-      "sector": "technology",
-      "business": "corporate technology",
-      "source": "https://en.wikipedia.org/wiki/List_of_DC_Universe_locations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:QEN"
     },
     {
       "ticker": "SFT",
       "name": "S.T.A.G.G. Enterprises",
       "cap": 65,
       "sector": "industrial",
-      "business": "chemical and industrial engineering"
-    },
-    {
-      "ticker": "ALV",
-      "name": "Alva Technologies",
-      "cap": 65,
-      "sector": "technology",
-      "business": "advanced engineering",
+      "business": "chemical and industrial engineering",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:SFT"
     },
     {
       "ticker": "HRC",
       "name": "Holt Industries",
       "cap": 55,
       "sector": "technology",
-      "business": "computing and engineering"
-    },
-    {
-      "ticker": "VEI",
-      "name": "Veidt Enterprises",
-      "cap": 50,
-      "sector": "industrial",
-      "business": "diversified holdings",
+      "business": "computing and engineering",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:HRC"
     },
     {
       "ticker": "SUN",
@@ -516,69 +247,54 @@
       "sector": "biotech",
       "business": "biomedical research",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "continuity": "Prime Earth comics",
+      "valuation": "synthetic",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "DCX:SUN"
     },
     {
       "ticker": "DAY",
       "name": "Dayton Industries",
       "cap": 45,
       "sector": "technology",
-      "business": "advanced electronics"
-    },
-    {
-      "ticker": "GTH",
-      "name": "GothCorp",
-      "cap": 45,
-      "sector": "industrial",
-      "business": "industrial research",
-      "source": "https://en.wikipedia.org/wiki/List_of_DC_Universe_locations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "business": "advanced electronics",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://dc.fandom.com/wiki/Category:Businesses",
+      "valuation": "synthetic",
+      "id": "DCX:DAY"
     },
     {
       "ticker": "FER",
       "name": "Ferris Aircraft",
       "cap": 40,
       "sector": "defense",
-      "business": "aviation and aerospace"
-    },
-    {
-      "ticker": "SVN",
-      "name": "Sivana Industries",
-      "cap": 40,
-      "sector": "technology",
-      "business": "scientific engineering",
+      "business": "aviation and aerospace",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:FER"
     },
     {
       "ticker": "AMZ",
       "name": "AmerTek Industries",
       "cap": 35,
       "sector": "defense",
-      "business": "military technology"
-    },
-    {
-      "ticker": "STR",
-      "name": "Starrware Industries",
-      "cap": 35,
-      "sector": "technology",
-      "business": "software and engineering",
+      "business": "military technology",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "CAL",
-      "name": "Cale-Anderson Pharmaceuticals",
-      "cap": 35,
-      "sector": "biotech",
-      "business": "pharmaceuticals",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:AMZ"
     },
     {
       "ticker": "RAT",
@@ -586,9 +302,13 @@
       "cap": 30,
       "sector": "industrial",
       "business": "manufacturing",
-      "source": "https://en.wikipedia.org/wiki/List_of_DC_Universe_locations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "source": "https://dc.fandom.com/wiki/Category:Businesses",
+      "continuity": "Prime Earth comics",
+      "valuation": "synthetic",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "DCX:RAT"
     },
     {
       "ticker": "ACE",
@@ -596,9 +316,13 @@
       "cap": 26,
       "sector": "industrial",
       "business": "chemical processing",
-      "source": "https://en.wikipedia.org/wiki/List_of_DC_Universe_locations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "source": "https://dc.fandom.com/wiki/Category:Businesses",
+      "continuity": "Prime Earth comics",
+      "valuation": "synthetic",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "DCX:ACE"
     },
     {
       "ticker": "STW",
@@ -606,301 +330,187 @@
       "cap": 25,
       "sector": "industrial",
       "business": "engineering",
-      "source": "https://en.wikipedia.org/wiki/List_of_DC_Universe_locations",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "KNE",
-      "name": "Kane Industries",
-      "cap": 25,
-      "sector": "industrial",
-      "business": "industrial holdings",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "CAT",
-      "name": "CatCo Worldwide Media",
-      "cap": 24,
-      "sector": "media",
-      "business": "media publishing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "KEY",
-      "name": "Keystone Motors",
-      "cap": 22,
-      "sector": "industrial",
-      "business": "automotive manufacturing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "DAB",
-      "name": "Daggett Industries",
-      "cap": 20,
-      "sector": "biotech",
-      "business": "pharmaceuticals and chemicals"
+      "continuity": "Prime Earth comics",
+      "valuation": "synthetic",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "DCX:STW"
     },
     {
       "ticker": "GAL",
       "name": "Galaxy Communications",
       "cap": 20,
       "sector": "media",
-      "business": "broadcasting"
-    },
-    {
-      "ticker": "MOT",
-      "name": "Mason Oil Imports",
-      "cap": 20,
-      "sector": "energy",
-      "business": "petroleum imports",
+      "business": "broadcasting",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "SOD",
-      "name": "Soder Cola",
-      "cap": 20,
-      "sector": "consumer",
-      "business": "beverages",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "DRK",
-      "name": "Drake Industries",
-      "cap": 18,
-      "sector": "industrial",
-      "business": "industrial operations",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "RPL",
-      "name": "Repli-Tech Industries",
-      "cap": 16,
-      "sector": "technology",
-      "business": "advanced technology",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "UCC",
-      "name": "Ultimate Computer Corporation",
-      "cap": 16,
-      "sector": "technology",
-      "business": "computing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "MET",
-      "name": "Metagen Inc.",
-      "cap": 15,
-      "sector": "biotech",
-      "business": "biotechnology",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "UFP",
-      "name": "Universal Food Products",
-      "cap": 15,
-      "sector": "consumer",
-      "business": "food manufacturing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "DBS",
-      "name": "Dodds-Bessing Steel",
-      "cap": 14,
-      "sector": "industrial",
-      "business": "steel manufacturing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "GEN",
-      "name": "Genetech",
-      "cap": 12,
-      "sector": "biotech",
-      "business": "genetics",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "OCR",
-      "name": "Ocran Industries",
-      "cap": 12,
-      "sector": "industrial",
-      "business": "industrial operations",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "BHA",
-      "name": "Blackhawk Airways",
-      "cap": 12,
-      "sector": "industrial",
-      "business": "aviation services",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "ZES",
-      "name": "Zesti Cola",
-      "cap": 12,
-      "sector": "consumer",
-      "business": "beverages",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "THE",
-      "name": "Themyscira Industries",
-      "cap": 12,
-      "sector": "industrial",
-      "business": "industrial operations",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "VHN",
-      "name": "Van Horn Industries",
-      "cap": 10,
-      "sector": "industrial",
-      "business": "industrial operations",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "MAX",
-      "name": "Max Rager",
-      "cap": 10,
-      "sector": "consumer",
-      "business": "energy drinks",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "MON",
-      "name": "Monarch Studios",
-      "cap": 9,
-      "sector": "media",
-      "business": "film production",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:GAL"
     },
     {
       "ticker": "DPL",
       "name": "Daily Planet",
       "cap": 8,
       "sector": "media",
-      "business": "news publishing"
-    },
-    {
-      "ticker": "APX",
-      "name": "Apex Broadcasting",
-      "cap": 8,
-      "sector": "media",
-      "business": "broadcasting",
+      "business": "news publishing",
+      "continuity": "Prime Earth comics",
+      "market": "DCX",
+      "currency": "USD",
+      "status": "assumed operating",
       "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "valuation": "synthetic",
+      "id": "DCX:DPL"
+    }
+  ],
+  "MCU": [
+    {
+      "ticker": "STK",
+      "name": "Stark Industries",
+      "cap": 200,
+      "sector": "technology",
+      "business": "advanced computing and clean energy",
+      "continuity": "MCU Sacred Timeline",
+      "market": "MCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "valuation": "synthetic",
+      "id": "MCU:STK"
     },
     {
-      "ticker": "BBI",
-      "name": "Big Belly Burger",
-      "cap": 7,
-      "sector": "consumer",
-      "business": "restaurants"
+      "ticker": "RXN",
+      "name": "Roxxon Energy",
+      "cap": 170,
+      "sector": "energy",
+      "business": "oil, gas and power",
+      "continuity": "MCU Sacred Timeline",
+      "market": "MCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "valuation": "synthetic",
+      "id": "MCU:RXN"
     },
     {
-      "ticker": "GBS",
-      "name": "Gotham Broadcasting Company",
-      "cap": 7,
-      "sector": "media",
-      "business": "broadcasting",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "ticker": "HMR",
+      "name": "Hammer Industries",
+      "cap": 75,
+      "sector": "defense",
+      "business": "military hardware",
+      "continuity": "MCU Sacred Timeline",
+      "market": "MCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "valuation": "synthetic",
+      "id": "MCU:HMR"
     },
     {
-      "ticker": "SND",
-      "name": "Sundollar",
-      "cap": 6,
-      "sector": "consumer",
-      "business": "coffee retail",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
-    },
-    {
-      "ticker": "JNX",
-      "name": "Janus Cosmetics",
-      "cap": 5,
-      "sector": "consumer",
-      "business": "cosmetics"
-    },
-    {
-      "ticker": "ZTH",
-      "name": "Zithertech",
-      "cap": 5,
-      "sector": "biotech",
-      "business": "biotechnology"
-    },
-    {
-      "ticker": "SCS",
-      "name": "Southern Cross Salvage Corporation",
-      "cap": 5,
+      "ticker": "RND",
+      "name": "Rand Enterprises",
+      "cap": 25,
       "sector": "industrial",
-      "business": "salvage",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "business": "diversified industrial operations",
+      "continuity": "MCU Sacred Timeline",
+      "market": "MCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "valuation": "synthetic",
+      "id": "MCU:RND"
     },
     {
-      "ticker": "NST",
-      "name": "Newstime Magazine",
-      "cap": 4,
-      "sector": "media",
-      "business": "publishing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "ticker": "BSP",
+      "name": "Bishop Security",
+      "cap": 9,
+      "sector": "defense",
+      "business": "security services",
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "continuity": "MCU Sacred Timeline",
+      "valuation": "synthetic",
+      "market": "MCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "id": "MCU:BSP"
     },
     {
-      "ticker": "DST",
-      "name": "Daily Star",
-      "cap": 4,
-      "sector": "media",
-      "business": "publishing",
-      "source": "https://dc.fandom.com/wiki/Category:Businesses",
-      "continuity": "composite / historical",
-      "valuation": "synthetic"
+      "ticker": "FST",
+      "name": "Fisk Industries",
+      "cap": 8,
+      "sector": "industrial",
+      "business": "real estate and development",
+      "continuity": "MCU Sacred Timeline",
+      "market": "MCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "valuation": "synthetic",
+      "id": "MCU:FST"
+    }
+  ],
+  "DCU": [
+    {
+      "ticker": "LTH",
+      "name": "LuthorCorp",
+      "cap": 210,
+      "sector": "technology",
+      "business": "advanced technology",
+      "continuity": "DCU screen",
+      "market": "DCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://www.comingsoon.net/movies/news/2017955-batman-wayne-enterprises-dcu-james-gunn-update/xwp_curated_content",
+      "valuation": "synthetic",
+      "id": "DCU:LTH"
+    },
+    {
+      "ticker": "STG",
+      "name": "Stagg Industries",
+      "cap": 65,
+      "sector": "industrial",
+      "business": "industrial engineering",
+      "continuity": "DCU screen",
+      "market": "DCU",
+      "currency": "USD",
+      "status": "assumed operating",
+      "source": "https://www.comingsoon.net/movies/news/2017955-batman-wayne-enterprises-dcu-james-gunn-update/xwp_curated_content",
+      "valuation": "synthetic",
+      "id": "DCU:STG"
+    }
+  ],
+  "MGC": [
+    {
+      "ticker": "IPL",
+      "name": "Interplaneteur Inc.",
+      "cap": 120000,
+      "sector": "industrial",
+      "business": "intergalactic corporate holdings",
+      "source": "https://marvel.fandom.com/wiki/Milky_Way",
+      "continuity": "Earth-616 comics",
+      "market": "MGC",
+      "currency": "GCU",
+      "status": "operating status unverified; indicative only",
+      "valuation": "synthetic billions of modeled galactic credits",
+      "id": "MGC:IPL"
+    },
+    {
+      "ticker": "LLL",
+      "name": "Landau, Luckman & Lake",
+      "cap": 80000,
+      "sector": "finance",
+      "business": "intergalactic and interdimensional holdings",
+      "source": "https://marvel.fandom.com/wiki/Earth-616",
+      "continuity": "Earth-616 comics",
+      "market": "MGC",
+      "currency": "GCU",
+      "status": "operating status unverified; indicative only",
+      "valuation": "synthetic billions of modeled galactic credits",
+      "id": "MGC:LLL"
     }
   ]
 }
