@@ -17,48 +17,114 @@ The hourly GitHub Actions workflow fetches GDELT headlines, classifies direction
 
 ## Initial constituents
 
-### Marvel — 16 constituents
+### Marvel — 47 constituents
 
-| Company | Simulated cap ($B) | Initial weight |
-|---|---:|---:|
-| Stark Industries | 200 | 20.51% |
-| Roxxon Energy | 170 | 17.44% |
-| Alchemax | 125 | 12.82% |
-| Oscorp | 105 | 10.77% |
-| Hammer Industries | 75 | 7.69% |
-| Pym Technologies | 60 | 6.15% |
-| Advanced Idea Mechanics | 45 | 4.62% |
-| Fujikawa Industries | 40 | 4.10% |
-| Trask Industries | 35 | 3.59% |
-| Worthington Industries | 30 | 3.08% |
-| Rand Enterprises | 25 | 2.56% |
-| Cybertek | 20 | 2.05% |
-| Life Foundation | 18 | 1.85% |
-| Damage Control | 12 | 1.23% |
-| Fisk Industries | 8 | 0.82% |
-| Daily Bugle | 7 | 0.72% |
+| Ticker | Company | Sector | Synthetic cap ($B) | Initial weight |
+|---|---|---|---:|---:|
+| STK | Stark Industries | technology | 200 | 11.07% |
+| RXN | Roxxon Energy | energy | 170 | 9.41% |
+| ALX | Alchemax | biotech | 125 | 6.92% |
+| OSC | Oscorp | biotech | 105 | 5.81% |
+| VDM | Von Doom Industries | industrial | 90 | 4.98% |
+| PKR | Parker Industries | technology | 85 | 4.70% |
+| HMR | Hammer Industries | defense | 75 | 4.15% |
+| FRS | Frost International | technology | 70 | 3.87% |
+| BYD | Beyond Corporation | technology | 65 | 3.60% |
+| ORG | OrgoCorp | biotech | 65 | 3.60% |
+| PIM | Pym Technologies | technology | 60 | 3.32% |
+| CTE | Cross Technological Enterprises | technology | 55 | 3.04% |
+| QNG | Qeng Enterprises | industrial | 45 | 2.49% |
+| FJK | Fujikawa Industries | technology | 40 | 2.21% |
+| TRS | Trask Industries | defense | 35 | 1.94% |
+| HOR | Horizon Labs | technology | 35 | 1.94% |
+| BNT | Baintronics | technology | 32 | 1.77% |
+| WTH | Worthington Industries | industrial | 30 | 1.66% |
+| CGI | Confederated Global Investments | finance | 30 | 1.66% |
+| ISO | Isodyne Energy | energy | 28 | 1.55% |
+| RND | Rand Enterprises | industrial | 25 | 1.38% |
+| OXE | O.X.E. | biotech | 25 | 1.38% |
+| BRD | Brand Corporation | biotech | 24 | 1.33% |
+| CYB | Cybertek | technology | 20 | 1.11% |
+| MCF | Midland Circle Financial | finance | 20 | 1.11% |
+| RCH | Richmond Enterprises | industrial | 20 | 1.11% |
+| LFE | Life Foundation | biotech | 18 | 1.00% |
+| ASR | Asano Robotics | technology | 18 | 1.00% |
+| EEC | Edison Electric | energy | 18 | 1.00% |
+| EPS | Eastern Pacific Shipping | industrial | 16 | 0.89% |
+| CAL | Callisto Aerospace | defense | 15 | 0.83% |
+| GTG | GT Agrochemical | industrial | 15 | 0.83% |
+| ALF | American Life Assured | finance | 14 | 0.77% |
+| DSC | Damage Control | industrial | 12 | 0.66% |
+| ANV | Anvil | defense | 12 | 0.66% |
+| MTB | Metrobank | finance | 12 | 0.66% |
+| MML | Momentum Labs | technology | 10 | 0.55% |
+| GMC | Geffen-Meyer Chemicals | industrial | 10 | 0.55% |
+| BSP | Bishop Security | defense | 9 | 0.50% |
+| ATP | Atreus Plastics | industrial | 9 | 0.50% |
+| FST | Fisk Industries | industrial | 8 | 0.44% |
+| UAC | Union Allied Construction | industrial | 8 | 0.44% |
+| HBT | Heirlum Biotechnologies | biotech | 8 | 0.44% |
+| DBL | Daily Bugle | media | 7 | 0.39% |
+| GTL | General Techtronics Laboratories | technology | 6 | 0.33% |
+| DCL | Declan Research | biotech | 5 | 0.28% |
+| NYB | New York Bulletin | media | 3 | 0.17% |
 
-### DC — 17 constituents
+### DC — 52 constituents
 
-| Company | Simulated cap ($B) | Initial weight |
-|---|---:|---:|
-| Wayne Enterprises | 220 | 21.26% |
-| LexCorp | 210 | 20.29% |
-| Kord Industries | 100 | 9.66% |
-| Queen Industries | 95 | 9.18% |
-| S.T.A.R. Labs | 80 | 7.73% |
-| S.T.A.G.G. Enterprises | 65 | 6.28% |
-| Holt Industries | 55 | 5.31% |
-| Dayton Industries | 45 | 4.35% |
-| Ferris Aircraft | 40 | 3.86% |
-| AmerTek Industries | 35 | 3.38% |
-| Cadmus | 25 | 2.42% |
-| Daggett Industries | 20 | 1.93% |
-| Galaxy Communications | 20 | 1.93% |
-| Daily Planet | 8 | 0.77% |
-| Big Belly Burger | 7 | 0.68% |
-| Janus Cosmetics | 5 | 0.48% |
-| Zithertech | 5 | 0.48% |
+| Ticker | Company | Sector | Synthetic cap ($B) | Initial weight |
+|---|---|---|---:|---:|
+| WYN | Wayne Enterprises | industrial | 220 | 12.11% |
+| LEX | LexCorp | technology | 210 | 11.56% |
+| KRD | Kord Industries | technology | 100 | 5.50% |
+| QEN | Queen Industries | defense | 95 | 5.23% |
+| HAL | Halo Corporation | technology | 85 | 4.68% |
+| LOR | Maxwell Lord Enterprises | technology | 75 | 4.13% |
+| SFT | S.T.A.G.G. Enterprises | industrial | 65 | 3.58% |
+| ALV | Alva Technologies | technology | 65 | 3.58% |
+| HRC | Holt Industries | technology | 55 | 3.03% |
+| VEI | Veidt Enterprises | industrial | 50 | 2.75% |
+| SUN | Sunderland Corporation | biotech | 48 | 2.64% |
+| DAY | Dayton Industries | technology | 45 | 2.48% |
+| GTH | GothCorp | industrial | 45 | 2.48% |
+| FER | Ferris Aircraft | defense | 40 | 2.20% |
+| SVN | Sivana Industries | technology | 40 | 2.20% |
+| AMZ | AmerTek Industries | defense | 35 | 1.93% |
+| STR | Starrware Industries | technology | 35 | 1.93% |
+| CAL | Cale-Anderson Pharmaceuticals | biotech | 35 | 1.93% |
+| RAT | Rathaway Industries | industrial | 30 | 1.65% |
+| ACE | Ace Chemicals | industrial | 26 | 1.43% |
+| STW | Steelworks | industrial | 25 | 1.38% |
+| KNE | Kane Industries | industrial | 25 | 1.38% |
+| CAT | CatCo Worldwide Media | media | 24 | 1.32% |
+| KEY | Keystone Motors | industrial | 22 | 1.21% |
+| DAB | Daggett Industries | biotech | 20 | 1.10% |
+| GAL | Galaxy Communications | media | 20 | 1.10% |
+| MOT | Mason Oil Imports | energy | 20 | 1.10% |
+| SOD | Soder Cola | consumer | 20 | 1.10% |
+| DRK | Drake Industries | industrial | 18 | 0.99% |
+| RPL | Repli-Tech Industries | technology | 16 | 0.88% |
+| UCC | Ultimate Computer Corporation | technology | 16 | 0.88% |
+| MET | Metagen Inc. | biotech | 15 | 0.83% |
+| UFP | Universal Food Products | consumer | 15 | 0.83% |
+| DBS | Dodds-Bessing Steel | industrial | 14 | 0.77% |
+| GEN | Genetech | biotech | 12 | 0.66% |
+| OCR | Ocran Industries | industrial | 12 | 0.66% |
+| BHA | Blackhawk Airways | industrial | 12 | 0.66% |
+| ZES | Zesti Cola | consumer | 12 | 0.66% |
+| THE | Themyscira Industries | industrial | 12 | 0.66% |
+| VHN | Van Horn Industries | industrial | 10 | 0.55% |
+| MAX | Max Rager | consumer | 10 | 0.55% |
+| MON | Monarch Studios | media | 9 | 0.50% |
+| DPL | Daily Planet | media | 8 | 0.44% |
+| APX | Apex Broadcasting | media | 8 | 0.44% |
+| BBI | Big Belly Burger | consumer | 7 | 0.39% |
+| GBS | Gotham Broadcasting Company | media | 7 | 0.39% |
+| SND | Sundollar | consumer | 6 | 0.33% |
+| JNX | Janus Cosmetics | consumer | 5 | 0.28% |
+| ZTH | Zithertech | biotech | 5 | 0.28% |
+| SCS | Southern Cross Salvage Corporation | industrial | 5 | 0.28% |
+| NST | Newstime Magazine | media | 4 | 0.22% |
+| DST | Daily Star | media | 4 | 0.22% |
 
 ## Hosting
 Make the repository public and enable GitHub Pages. For ongoing deployment, configure a Pages workflow; branch publishing may not redeploy on bot commits.
