@@ -1,0 +1,237 @@
+{
+  "Marvel": [
+    {
+      "ticker": "STK",
+      "name": "Stark Industries",
+      "cap": 200,
+      "sector": "technology",
+      "business": "advanced computing and clean energy"
+    },
+    {
+      "ticker": "RXN",
+      "name": "Roxxon Energy",
+      "cap": 170,
+      "sector": "energy",
+      "business": "oil, gas and power"
+    },
+    {
+      "ticker": "ALX",
+      "name": "Alchemax",
+      "cap": 125,
+      "sector": "biotech",
+      "business": "industrial biotechnology"
+    },
+    {
+      "ticker": "OSC",
+      "name": "Oscorp",
+      "cap": 105,
+      "sector": "biotech",
+      "business": "genetics and aerospace research"
+    },
+    {
+      "ticker": "HMR",
+      "name": "Hammer Industries",
+      "cap": 75,
+      "sector": "defense",
+      "business": "military hardware"
+    },
+    {
+      "ticker": "PIM",
+      "name": "Pym Technologies",
+      "cap": 60,
+      "sector": "technology",
+      "business": "miniaturization and advanced materials"
+    },
+    {
+      "ticker": "AIM",
+      "name": "Advanced Idea Mechanics",
+      "cap": 45,
+      "sector": "technology",
+      "business": "experimental robotics"
+    },
+    {
+      "ticker": "FJK",
+      "name": "Fujikawa Industries",
+      "cap": 40,
+      "sector": "technology",
+      "business": "industrial electronics"
+    },
+    {
+      "ticker": "TRS",
+      "name": "Trask Industries",
+      "cap": 35,
+      "sector": "defense",
+      "business": "robotic security systems"
+    },
+    {
+      "ticker": "WTH",
+      "name": "Worthington Industries",
+      "cap": 30,
+      "sector": "industrial",
+      "business": "manufacturing"
+    },
+    {
+      "ticker": "RND",
+      "name": "Rand Enterprises",
+      "cap": 25,
+      "sector": "industrial",
+      "business": "diversified industrial operations"
+    },
+    {
+      "ticker": "CYB",
+      "name": "Cybertek",
+      "cap": 20,
+      "sector": "technology",
+      "business": "cybernetic devices"
+    },
+    {
+      "ticker": "LFE",
+      "name": "Life Foundation",
+      "cap": 18,
+      "sector": "biotech",
+      "business": "space and biomedical research"
+    },
+    {
+      "ticker": "DSC",
+      "name": "Damage Control",
+      "cap": 12,
+      "sector": "industrial",
+      "business": "disaster reconstruction"
+    },
+    {
+      "ticker": "DBL",
+      "name": "Daily Bugle",
+      "cap": 7,
+      "sector": "media",
+      "business": "news publishing"
+    },
+    {
+      "ticker": "FST",
+      "name": "Fisk Industries",
+      "cap": 8,
+      "sector": "industrial",
+      "business": "real estate and development"
+    }
+  ],
+  "DC": [
+    {
+      "ticker": "WYN",
+      "name": "Wayne Enterprises",
+      "cap": 220,
+      "sector": "industrial",
+      "business": "infrastructure and diversified manufacturing"
+    },
+    {
+      "ticker": "LEX",
+      "name": "LexCorp",
+      "cap": 210,
+      "sector": "technology",
+      "business": "energy and advanced technology"
+    },
+    {
+      "ticker": "KRD",
+      "name": "Kord Industries",
+      "cap": 100,
+      "sector": "technology",
+      "business": "electronics and robotics"
+    },
+    {
+      "ticker": "QEN",
+      "name": "Queen Industries",
+      "cap": 95,
+      "sector": "defense",
+      "business": "engineering and aerospace"
+    },
+    {
+      "ticker": "STA",
+      "name": "S.T.A.R. Labs",
+      "cap": 80,
+      "sector": "biotech",
+      "business": "applied scientific research"
+    },
+    {
+      "ticker": "SFT",
+      "name": "S.T.A.G.G. Enterprises",
+      "cap": 65,
+      "sector": "industrial",
+      "business": "chemical and industrial engineering"
+    },
+    {
+      "ticker": "HRC",
+      "name": "Holt Industries",
+      "cap": 55,
+      "sector": "technology",
+      "business": "computing and engineering"
+    },
+    {
+      "ticker": "DAY",
+      "name": "Dayton Industries",
+      "cap": 45,
+      "sector": "technology",
+      "business": "advanced electronics"
+    },
+    {
+      "ticker": "FER",
+      "name": "Ferris Aircraft",
+      "cap": 40,
+      "sector": "defense",
+      "business": "aviation and aerospace"
+    },
+    {
+      "ticker": "AMZ",
+      "name": "AmerTek Industries",
+      "cap": 35,
+      "sector": "defense",
+      "business": "military technology"
+    },
+    {
+      "ticker": "CAD",
+      "name": "Cadmus",
+      "cap": 25,
+      "sector": "biotech",
+      "business": "genetic research"
+    },
+    {
+      "ticker": "DAB",
+      "name": "Daggett Industries",
+      "cap": 20,
+      "sector": "biotech",
+      "business": "pharmaceuticals and chemicals"
+    },
+    {
+      "ticker": "GAL",
+      "name": "Galaxy Communications",
+      "cap": 20,
+      "sector": "media",
+      "business": "broadcasting"
+    },
+    {
+      "ticker": "DPL",
+      "name": "Daily Planet",
+      "cap": 8,
+      "sector": "media",
+      "business": "news publishing"
+    },
+    {
+      "ticker": "JNX",
+      "name": "Janus Cosmetics",
+      "cap": 5,
+      "sector": "consumer",
+      "business": "cosmetics"
+    },
+    {
+      "ticker": "ZTH",
+      "name": "Zithertech",
+      "cap": 5,
+      "sector": "biotech",
+      "business": "biotechnology"
+    },
+    {
+      "ticker": "BBI",
+      "name": "Big Belly Burger",
+      "cap": 7,
+      "sector": "consumer",
+      "business": "restaurants"
+    }
+  ]
+}
