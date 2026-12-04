@@ -1,0 +1,67 @@
+[
+  {
+    "ticker": "PKR",
+    "name": "Parker Industries",
+    "cap": null,
+    "sector": "technology",
+    "business": "consumer electronics and communications",
+    "source": "https://marvel.fandom.com/wiki/Parker_Industries_(Earth-616)",
+    "continuity": "Earth-616 comics",
+    "valuation": "not estimated",
+    "status": "Dissolved; Fall of Parker (2017 publication)",
+    "currency": "USD",
+    "market": "historical"
+  },
+  {
+    "ticker": "ORG",
+    "name": "OrgoCorp",
+    "cap": 50000,
+    "sector": "biotech",
+    "business": "extraterrestrial biotechnology",
+    "source": "https://marvelcinematicuniverse.fandom.com/wiki/OrgoCorp",
+    "continuity": "MCU Sacred Timeline",
+    "valuation": "Illustrative pre-shutdown billions of modeled credits; not canon",
+    "status": "Reported shutdown following Guardians Vol. 3, approximately 2026 story time",
+    "currency": "GCU",
+    "market": "MCU-GAL"
+  },
+  {
+    "ticker": "PIM",
+    "name": "Pym Technologies",
+    "cap": null,
+    "sector": "technology",
+    "business": "miniaturization and advanced materials",
+    "continuity": "MCU Sacred Timeline",
+    "status": "Headquarters destroyed in Ant-Man; subsequent corporate status unverified",
+    "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+    "currency": "USD",
+    "market": "historical",
+    "valuation": "not estimated"
+  },
+  {
+    "ticker": "ISO",
+    "name": "Isodyne Energy",
+    "cap": null,
+    "sector": "energy",
+    "business": "energy research",
+    "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+    "continuity": "MCU Sacred Timeline",
+    "valuation": "not estimated",
+    "status": "1940s-era business; present status unverified",
+    "currency": "USD",
+    "market": "historical"
+  },
+  {
+    "ticker": "VEI",
+    "name": "Veidt Enterprises",
+    "cap": null,
+    "sector": "industrial",
+    "business": "diversified holdings",
+    "source": "https://en.wikipedia.org/wiki/Watchmen",
+    "continuity": "Watchmen",
+    "valuation": "not estimated",
+    "status": "Separate historical continuity; no Prime Earth listing",
+    "currency": "USD",
+    "market": "historical"
+  }
+]
