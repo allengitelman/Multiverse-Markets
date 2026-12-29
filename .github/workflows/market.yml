@@ -2,7 +2,7 @@ name: Refresh fictional markets
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '23 */3 * * *'
 permissions:
   contents: write
 concurrency:
@@ -16,10 +16,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m unittest discover -s tests
       - run: python update.py
-      - run: |
+      - if: always()
+        run: |
           git config user.name "multiverse-market-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add market-v3.json
+          git add market-v3.json update-status.json live-data.json
           git diff --cached --quiet || git commit -m "Refresh simulated market data"
           git push
