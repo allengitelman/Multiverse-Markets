@@ -1,0 +1,11 @@
+{
+  "status": "degraded",
+  "attempted": "2026-12-29T03:26:12.112272+00:00",
+  "lastSuccess": "2026-12-29T03:26:12.112272+00:00",
+  "articlesFetched": 20,
+  "provider": "Official EIA/Federal Reserve RSS fallback",
+  "sources": [
+    "https://www.federalreserve.gov/feeds/press_all.xml"
+  ],
+  "message": "GDELT rate-limited; narrower official feeds used"
+}

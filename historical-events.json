@@ -1,0 +1,90 @@
+[
+  {
+    "id": "dotcom-peak-2000",
+    "date": "2000-03-10",
+    "title": "The Nasdaq reaches its dot-com-era peak",
+    "source": "https://www.goldmansachs.com/our-firm/history/moments/2000-dot-com-bubble",
+    "publisher": "Goldman Sachs historical review",
+    "scenarioMoves": {
+      "technology": -0.04,
+      "media": -0.02
+    },
+    "note": "Retrospective milestone. Negative move is an authored scenario beginning near the peak, not an observed same-day effect or causal estimate."
+  },
+  {
+    "id": "fed-cut-2001",
+    "date": "2001-01-03",
+    "title": "Federal Reserve cuts rates amid economic weakness",
+    "source": "https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/",
+    "publisher": "Federal Reserve Board",
+    "scenarioMoves": {
+      "finance": 0.01,
+      "technology": 0.01
+    },
+    "note": "Authored scenario assumption; overlaps with the monthly rate input."
+  },
+  {
+    "id": "coordinated-rate-cuts-2008",
+    "date": "2008-10-08",
+    "title": "Central banks announce coordinated rate cuts",
+    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081008a.htm",
+    "publisher": "Federal Reserve Board",
+    "scenarioMoves": {
+      "finance": -0.04,
+      "industrial": -0.02,
+      "consumer": -0.02
+    },
+    "note": "Authored stress scenario for the crisis, not a measured effect of the rate cuts."
+  },
+  {
+    "id": "who-pandemic-2020",
+    "date": "2020-03-11",
+    "title": "WHO characterizes COVID-19 as a pandemic",
+    "source": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+    "publisher": "World Health Organization",
+    "scenarioMoves": {
+      "consumer": -0.04,
+      "industrial": -0.03,
+      "finance": -0.02,
+      "energy": -0.04,
+      "biotech": 0.02,
+      "technology": 0.01
+    },
+    "note": "Authored scenario assumption, not measured pandemic returns."
+  },
+  {
+    "id": "wti-futures-negative-2020",
+    "date": "2020-04-20",
+    "title": "Front-month WTI futures trade below zero",
+    "source": "https://www.eia.gov/todayinenergy/detail.php?id=46336",
+    "publisher": "U.S. Energy Information Administration",
+    "scenarioMoves": {
+      "energy": -0.03
+    },
+    "note": "Event concerns the futures contract, distinct from the monthly spot-price input. Added move is an authored assumption."
+  },
+  {
+    "id": "fed-june-2022",
+    "date": "2022-06-15",
+    "title": "Federal Reserve announces a larger rate increase",
+    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+    "publisher": "Federal Reserve Board",
+    "scenarioMoves": {
+      "finance": -0.015,
+      "technology": -0.01
+    },
+    "note": "Authored scenario assumption; may overlap with the monthly rate input."
+  },
+  {
+    "id": "svb-closure-2023",
+    "date": "2023-03-10",
+    "title": "California regulator closes Silicon Valley Bank",
+    "source": "https://dfpi.ca.gov/press_release/california-financial-regulator-takes-possession-of-silicon-valley-bank/",
+    "publisher": "California DFPI",
+    "scenarioMoves": {
+      "finance": -0.03,
+      "technology": -0.015
+    },
+    "note": "Authored scenario assumption, not a claim of observed sector effects."
+  }
+]
