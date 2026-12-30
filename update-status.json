@@ -1,11 +1,9 @@
 {
-  "status": "degraded",
-  "attempted": "2026-12-30T06:55:05.485374+00:00",
-  "lastSuccess": "2026-12-30T06:55:05.485374+00:00",
-  "articlesFetched": 20,
-  "provider": "Official EIA/Federal Reserve RSS fallback",
-  "sources": [
-    "https://www.federalreserve.gov/feeds/press_all.xml"
-  ],
-  "message": "GDELT unavailable; narrower official feeds used"
+  "status": "ok",
+  "attempted": "2026-12-30T20:54:32.315203+00:00",
+  "lastSuccess": "2026-12-30T20:54:32.315203+00:00",
+  "articlesFetched": 75,
+  "provider": "GDELT DOC 2",
+  "sources": [],
+  "message": "News refresh succeeded"
 }
