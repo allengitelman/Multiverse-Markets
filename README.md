@@ -35,6 +35,8 @@ GitHub Actions checks every three hours and preserves status even on failure. Th
 
 The 1999 replay is a versioned backfill snapshot, separate from ongoing news updates. Re-run the backfill and republish to incorporate newly released economic observations.
 
+News metadata comes from GDELT and official EIA/Federal Reserve RSS feeds; linked headlines remain attributable to the original publishers. The MIT license applies to this project's own software and documentation, not third-party data or marks.
+
 ## Markets
 
 Separate comics and screen continuities. Earth provisional USD markets may be simulated; galactic and sparse-evidence catalogs remain watchlists. GCU is a fictional modeling unit with no USD exchange rate. `historical.json`, `research-queue.json` and `market-metadata.json` record eligibility and unresolved candidates. Synthetic caps and listings are not verified public listings or publishable benchmarks.
