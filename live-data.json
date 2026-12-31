@@ -666,6 +666,7 @@
       "8673653fce89d7c648429d840bc5159880b1bcfed4bdb1e05a49f82d47f6d993",
       "86c6866c43c33173060f4ed9c606d6edb1e7b30a7f0bfeb21875c2fc616e86dd",
       "86cd4148823fbce3208da4510b6daa1158092d1bd27273c43a4d02be7356d8f9",
+      "86ec6a2f9e70f15774f00cbba7b9705124051aa616307f7f8d2a3ceba88bf31d",
       "8704985631d9cbb9086b9568ced95230e2387972f4a0fc5cea44c3468f8317fc",
       "876419ae8d6e8bfd3f336c3bb8ab1308aac6b06ae1b3456f054846810881b3bb",
       "87c2f2c394ada3f6b043cce22cc1aa44be59912ea9b56d093d7f73f493e14cde",
@@ -1795,17 +1796,25 @@
         "MCX": 10058.320970552146,
         "DCX": 10065.972332681016,
         "MCU": 10035.701517453797
+      },
+      {
+        "time": "2026-12-31T17:24:24.849535+00:00",
+        "MCX": 10058.320970552146,
+        "DCX": 10065.972332681016,
+        "MCU": 10035.701517453797
       }
     ],
-    "updated": "2026-12-31T06:57:12.435792+00:00"
+    "updated": "2026-12-31T17:24:24.849535+00:00"
   },
   "status": {
-    "status": "ok",
-    "attempted": "2026-12-31T06:57:12.435792+00:00",
-    "lastSuccess": "2026-12-31T06:57:12.435792+00:00",
-    "articlesFetched": 75,
-    "provider": "GDELT DOC 2",
-    "sources": [],
-    "message": "News refresh succeeded"
+    "status": "degraded",
+    "attempted": "2026-12-31T17:24:24.849535+00:00",
+    "lastSuccess": "2026-12-31T17:24:24.849535+00:00",
+    "articlesFetched": 20,
+    "provider": "Official EIA/Federal Reserve RSS fallback",
+    "sources": [
+      "https://www.federalreserve.gov/feeds/press_all.xml"
+    ],
+    "message": "GDELT unavailable; narrower official feeds used"
   }
 }
