@@ -2018,17 +2018,25 @@
         "MCX": 10058.320970552146,
         "DCX": 10065.972332681016,
         "MCU": 10035.701517453797
+      },
+      {
+        "time": "2027-01-02T06:51:52.696321+00:00",
+        "MCX": 10058.320970552146,
+        "DCX": 10065.972332681016,
+        "MCU": 10035.701517453797
       }
     ],
-    "updated": "2027-01-01T23:54:48.983104+00:00"
+    "updated": "2027-01-02T06:51:52.696321+00:00"
   },
   "status": {
-    "status": "ok",
-    "attempted": "2027-01-01T23:54:48.983104+00:00",
-    "lastSuccess": "2027-01-01T23:54:48.983104+00:00",
-    "articlesFetched": 75,
-    "provider": "GDELT DOC 2",
-    "sources": [],
-    "message": "News refresh succeeded"
+    "status": "degraded",
+    "attempted": "2027-01-02T06:51:52.696321+00:00",
+    "lastSuccess": "2027-01-02T06:51:52.696321+00:00",
+    "articlesFetched": 20,
+    "provider": "Official EIA/Federal Reserve RSS fallback",
+    "sources": [
+      "https://www.federalreserve.gov/feeds/press_all.xml"
+    ],
+    "message": "GDELT unavailable; narrower official feeds used"
   }
 }
